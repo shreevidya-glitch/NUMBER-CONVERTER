@@ -1,0 +1,18 @@
+```text
+NUMBER CONVERTER - OUTPUT
+
+===== NUMBER CONVERTER =====
+
+1. Binary
+2. Decimal
+3. Octal
+4. Hexadecimal
+
+Enter the number type: 2
+Enter the number: 25
+
+Binary      : 11001
+Decimal     : 25
+Octal       : 31
+Hexadecimal : 19
+```
